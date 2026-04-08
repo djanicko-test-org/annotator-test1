@@ -1,0 +1,19 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: annotator-test1
+  annotations:
+    github.com/project-slug: djanicko-test-org/annotator-test1
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/createdAt: 4/8/2026, 3:16:57 PM
+    custom.io/annotation: annotatioon
+    custom.io/other: value
+    backstage.io/template-version: 0.0.38
+  labels:
+    custom: custoom
+    other: test-label
+spec:
+  type: website
+  lifecycle: experimental
+  owner: group:default/djanicko
+  scaffoldedFrom: template:default/create-react-app-template-with-timestamp-entityref
